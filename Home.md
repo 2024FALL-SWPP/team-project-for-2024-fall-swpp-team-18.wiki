@@ -1,1 +1,3 @@
-Welcome to the team-project-for-2024-fall-swpp-team-18 wiki!
+게임 제목 : 관악산에서 살아남기
+
+팀원 : 신우림 (PM), 고재언, 김진식, 송원영, 이민우
